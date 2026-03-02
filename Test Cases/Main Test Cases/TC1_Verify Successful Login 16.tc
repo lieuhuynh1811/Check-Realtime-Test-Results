@@ -10,7 +10,7 @@ Steps:
 Expected result:
 'Appointment' section is displayed after successful login</description>
    <name>TC1_Verify Successful Login 16</name>
-   <tag></tag>
+   <tag>GetAll_Groups_UAM-READ-MS</tag>
    <comment>Story: Login to CURA system
 Given that the user has valid login information
 When he logins to CURA system
