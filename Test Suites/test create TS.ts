@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+    <name>test create TS</name>
+    <description></description>
+    <tag></tag>
+    <isRerun>false</isRerun>
+    <mailRecipient></mailRecipient>
+    <numberOfRerun>3</numberOfRerun>
+    <pageLoadTimeout>30</pageLoadTimeout>
+    <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+    <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+    <rerunImmediately>true</rerunImmediately>
+    <testSuiteGuid>6dd63a9c-8700-4057-9b70-fad08cad3e05</testSuiteGuid>
+    <testCaseLink>
+        <guid>6b905597-d848-48ae-8894-143304a73b65</guid>
+        <isReuseDriver>false</isReuseDriver>
+        <isRun>true</isRun>
+        <testCaseId>Test Cases/Main Test Cases/TC1_Verify Successful Login 9</testCaseId>
+        <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+        <variableLink>
+            <testDataLinkId></testDataLinkId>
+            <type>DEFAULT</type>
+            <value></value>
+            <variableId>53cecefe-e548-47df-93c4-470618e80f8f</variableId>
+        </variableLink>
+        <variableLink>
+            <testDataLinkId></testDataLinkId>
+            <type>DEFAULT</type>
+            <value></value>
+            <variableId>fc3dcd51-44ea-47b6-8086-3d6bc5a275e2</variableId>
+        </variableLink>
+    </testCaseLink>
+    <testCaseLink>
+        <guid>559ac283-762d-4ee0-8bbb-779d2580b892</guid>
+        <isReuseDriver>false</isReuseDriver>
+        <isRun>true</isRun>
+        <testCaseId>Test Cases/Main Test Cases/TC1_Verify Successful Login 8</testCaseId>
+        <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+        <variableLink>
+            <testDataLinkId></testDataLinkId>
+            <type>DEFAULT</type>
+            <value></value>
+            <variableId>303422f6-979f-4094-ba85-a85d2e0a5397</variableId>
+        </variableLink>
+        <variableLink>
+            <testDataLinkId></testDataLinkId>
+            <type>DEFAULT</type>
+            <value></value>
+            <variableId>5ac9b003-ed0c-4e30-93a5-188081be3c88</variableId>
+        </variableLink>
+    </testCaseLink>
+    <testCaseLink>
+        <guid>8c61bd84-149f-4a42-b05b-8e2c8364ce05</guid>
+        <isReuseDriver>false</isReuseDriver>
+        <isRun>true</isRun>
+        <testCaseId>Test Cases/Main Test Cases/TC1_Verify Successful Login 7</testCaseId>
+        <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+        <variableLink>
+            <testDataLinkId></testDataLinkId>
+            <type>DEFAULT</type>
+            <value></value>
+            <variableId>e5273fac-7105-44fd-a0e4-b6ab114afab4</variableId>
+        </variableLink>
+        <variableLink>
+            <testDataLinkId></testDataLinkId>
+            <type>DEFAULT</type>
+            <value></value>
+            <variableId>760f6250-c150-4383-aa8e-6e80ec1e0bad</variableId>
+        </variableLink>
+    </testCaseLink>
+</TestSuiteEntity>
